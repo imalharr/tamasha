@@ -1,0 +1,22 @@
+# Environment variables and secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Working SQLite database, audio cache, and runtime logs
+data/
+data/audio_cache/
+data\audio_cache
+
+# Exported build artifacts
+out/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/

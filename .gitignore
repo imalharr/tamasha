@@ -1,0 +1,47 @@
+# Environment variables & secrets (keep templates)
+.env
+.env.*
+!.env.example
+*.local
+
+# Node.js / Frontend build & Vercel
+node_modules/
+dist/
+dist-ssr/
+.vercel
+
+# Python virtual environments & caches
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Runtime databases, audio caches, private library JSON, & exported artifacts
+tamasha/data/
+tamasha-library/data/
+tamasha-library/out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

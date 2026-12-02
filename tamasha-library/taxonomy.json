@@ -1,0 +1,58 @@
+{
+  "languages": [
+    "Hindi",
+    "Punjabi",
+    "English",
+    "Bengali",
+    "Tamil/Telugu",
+    "Gujarati/Garba",
+    "Other"
+  ],
+  "kinds": {
+    "Hindi": [
+      "dance",
+      "retro",
+      "romantic",
+      "sufi",
+      "desi-hip-hop",
+      "other"
+    ],
+    "Punjabi": [
+      "bhangra",
+      "dance",
+      "romantic",
+      "hip-hop",
+      "other"
+    ],
+    "English": [
+      "hip-hop",
+      "pop",
+      "love",
+      "edm",
+      "other"
+    ],
+    "Bengali": [
+      "general"
+    ],
+    "Tamil/Telugu": [
+      "general"
+    ],
+    "Gujarati/Garba": [
+      "general"
+    ],
+    "Other": [
+      "general"
+    ]
+  },
+  "vibes": [
+    "dance",
+    "wedding",
+    "sangeet",
+    "pregame",
+    "romantic",
+    "sing-along",
+    "nostalgic",
+    "workout",
+    "chill"
+  ]
+}

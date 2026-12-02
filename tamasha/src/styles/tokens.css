@@ -1,0 +1,13 @@
+:root {
+  --bg: #0D0B12;
+  --in: #08070C;
+  --ln: #2B2733;
+  --tx: #EAE4D8;
+  --dm: #A39DAE;
+  --a: #F0771F;
+  --b: #86B7D4;
+  --danger: #D46A5E;
+
+  --font-display: 'Bebas Neue', 'Impact', 'Arial Narrow', sans-serif;
+  --font-mono: 'DM Mono', 'Consolas', 'Courier New', monospace;
+}

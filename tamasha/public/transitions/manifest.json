@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "sampleRate": 44100,
+  "loops": [
+    {
+      "file": "/transitions/loops/dhol_100.wav",
+      "name": "Dhol 100",
+      "bpm": 100,
+      "bars": 8,
+      "loopMode": "loop",
+      "samples": 846720
+    },
+    {
+      "file": "/transitions/loops/four_floor_128.wav",
+      "name": "Four floor 128",
+      "bpm": 128,
+      "bars": 8,
+      "loopMode": "loop",
+      "samples": 661500
+    },
+    {
+      "file": "/transitions/loops/boom_bap_90.wav",
+      "name": "Boom bap 90",
+      "bpm": 90,
+      "bars": 8,
+      "loopMode": "loop",
+      "samples": 940800
+    },
+    {
+      "file": "/transitions/loops/breakdown_110.wav",
+      "name": "Breakdown 110",
+      "bpm": 110,
+      "bars": 4,
+      "loopMode": "loop",
+      "samples": 384873
+    },
+    {
+      "file": "/transitions/loops/riser_120.wav",
+      "name": "Riser 120",
+      "bpm": 120,
+      "bars": 4,
+      "loopMode": "once",
+      "samples": 352800
+    }
+  ],
+  "voices": [
+    {
+      "file": "/transitions/voices/hold_up.wav",
+      "text": "Hold up. Hold up. Here we go.",
+      "lang": "en",
+      "voice": "en-IN-NeerjaNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/are_you_ready.wav",
+      "text": "Are you ready? Let's go.",
+      "lang": "en",
+      "voice": "en-IN-PrabhatNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/rewind.wav",
+      "text": "Rewind. From the top.",
+      "lang": "en",
+      "voice": "en-IN-NeerjaNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/lights_down.wav",
+      "text": "Lights down. Volume up.",
+      "lang": "en",
+      "voice": "en-IN-PrabhatNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/hands_up.wav",
+      "text": "Hands up if you came to dance.",
+      "lang": "en",
+      "voice": "en-IN-NeerjaNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/tamasha.wav",
+      "text": "Tamasha.",
+      "lang": "en",
+      "voice": "en-IN-PrabhatNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/chalo_hi.wav",
+      "text": "चलो, शुरू करते हैं।",
+      "lang": "hi",
+      "voice": "hi-IN-SwaraNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/aawaz_hi.wav",
+      "text": "आवाज़ ऊपर।",
+      "lang": "hi",
+      "voice": "hi-IN-MadhurNeural",
+      "method": "edge-tts"
+    },
+    {
+      "file": "/transitions/voices/chalo_bn.wav",
+      "text": "চলো, শুরু করা যাক।",
+      "lang": "bn",
+      "voice": "bn-IN-TanishaaNeural",
+      "method": "edge-tts"
+    }
+  ],
+  "skippedVoices": [],
+  "pads": [
+    {
+      "id": "builtin-pad-1",
+      "name": "Hold up",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/hold_up.wav",
+      "loopFile": "/transitions/loops/four_floor_128.wav",
+      "loopBpm": 128,
+      "bars": 4,
+      "repeats": 2,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-2",
+      "name": "Rewind",
+      "category": "Scratch",
+      "voiceFile": "/transitions/voices/rewind.wav",
+      "loopFile": "/transitions/loops/boom_bap_90.wav",
+      "loopBpm": 90,
+      "bars": 4,
+      "repeats": 2,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-3",
+      "name": "Ready",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/are_you_ready.wav",
+      "loopFile": "/transitions/loops/dhol_100.wav",
+      "loopBpm": 100,
+      "bars": 4,
+      "repeats": 2,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-4",
+      "name": "Lights down",
+      "category": "Effect",
+      "voiceFile": "/transitions/voices/lights_down.wav",
+      "loopFile": "/transitions/loops/breakdown_110.wav",
+      "loopBpm": 110,
+      "bars": 4,
+      "repeats": 1,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-5",
+      "name": "Hands up",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/hands_up.wav",
+      "loopFile": "/transitions/loops/four_floor_128.wav",
+      "loopBpm": 128,
+      "bars": 8,
+      "repeats": 1,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-6",
+      "name": "Tamasha tag",
+      "category": "Riser",
+      "voiceFile": "/transitions/voices/tamasha.wav",
+      "loopFile": "/transitions/loops/riser_120.wav",
+      "loopBpm": 120,
+      "bars": 4,
+      "repeats": 1,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.95,
+      "loopMode": "once",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-7",
+      "name": "Chalo",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/chalo_hi.wav",
+      "loopFile": "/transitions/loops/dhol_100.wav",
+      "loopBpm": 100,
+      "bars": 8,
+      "repeats": 1,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-8",
+      "name": "Beat only",
+      "category": "Loop",
+      "voiceFile": null,
+      "loopFile": "/transitions/loops/dhol_100.wav",
+      "loopBpm": 100,
+      "bars": 4,
+      "repeats": 4,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-9",
+      "name": "Aawaz upar",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/aawaz_hi.wav",
+      "loopFile": "/transitions/loops/boom_bap_90.wav",
+      "loopBpm": 90,
+      "bars": 4,
+      "repeats": 2,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    },
+    {
+      "id": "builtin-pad-10",
+      "name": "Chalo shuru",
+      "category": "Voice",
+      "voiceFile": "/transitions/voices/chalo_bn.wav",
+      "loopFile": "/transitions/loops/four_floor_128.wav",
+      "loopBpm": 128,
+      "bars": 4,
+      "repeats": 2,
+      "duckLevel": 20,
+      "voiceGain": 1.0,
+      "loopGain": 0.9,
+      "loopMode": "loop",
+      "builtin": true
+    }
+  ]
+}
